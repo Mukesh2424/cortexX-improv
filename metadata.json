@@ -1,0 +1,7 @@
+{
+  "name": "Improv Battle - CortexX",
+  "description": "A voice-first improv comedy game hosted by the charismatic CortexX AI. Step into the arena and test your wit!",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
